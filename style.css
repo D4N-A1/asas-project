@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    background:
+    linear-gradient(
+    135deg,
+    #020617,
+    #0F172A,
+    #111827
+    );
+    color:white;
+}
+
+/* LOGIN & REGISTER */
+
+.container{
+    width:420px;
+    margin:80px auto;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(34,211,238,.2);
+    border-radius:20px;
+    padding:35px;
+    box-shadow:
+    0 0 25px rgba(34,211,238,.25);
+}
+
+.logo{
+    text-align:center;
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+h1{
+    text-align:center;
+    color:#22D3EE;
+    font-family:'Orbitron',sans-serif;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#CBD5E1;
+    margin-bottom:25px;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+input,
+select{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.08);
+    color:white;
+    font-size:15px;
+}
+
+input::placeholder{
+    color:#94A3B8;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#22D3EE;
+    color:#0F172A;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:
+    0 0 20px #22D3EE;
+}
+
+.error{
+    background:#991B1B;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+.success{
+    background:#166534;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:15px;
+    text-align:center;
+}
+
+.footer{
+    text-align:center;
+    margin-top:20px;
+}
+
+.footer a{
+    color:#22D3EE;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* NAVBAR */
+
+.navbar{
+    width:100%;
+    background:#111827;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.3);
+}
+
+.brand{
+    font-family:'Orbitron',sans-serif;
+    color:#22D3EE;
+    font-size:24px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.navbar ul li a:hover{
+    color:#22D3EE;
+}
+
+/* DASHBOARD */
+
+.wrapper{
+    width:90%;
+    margin:30px auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#111827;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:
+    0 0 20px rgba(34,211,238,.15);
+}
+
+.card h2{
+    color:#22D3EE;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* TABLE */
+
+.table-container{
+    width:95%;
+    margin:30px auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#111827;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+table th{
+    background:#22D3EE;
+    color:black;
+    padding:15px;
+}
+
+table td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #1E293B;
+}
+
+table tr:hover{
+    background:#1E293B;
+}
+
+/* BUTTON */
+
+.btn{
+    padding:10px 15px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+}
+
+.btn-tambah{
+    background:#22D3EE;
+    color:black;
+}
+
+.btn-edit{
+    background:#F59E0B;
+    color:white;
+}
+
+.btn-hapus{
+    background:#DC2626;
+    color:white;
+}
+
+.btn-detail{
+    background:#16A34A;
+    color:white;
+}
+
+/* IMAGE */
+
+.cover{
+    width:80px;
+    height:100px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+/* FORM CRUD */
+
+.form-box{
+    width:600px;
+    margin:40px auto;
+    background:#111827;
+    padding:30px;
+    border-radius:15px;
+}
+
+.form-box h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#22D3EE;
+}
+
+.form-box input,
+.form-box select{
+    margin-bottom:15px;
+}
+
+.form-box button{
+    margin-top:10px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#94A3B8;
+}
